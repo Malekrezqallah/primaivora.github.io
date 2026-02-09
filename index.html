@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIMAIVORA Smart Solutions | IT, AI & Renewable Energy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="logo.png" alt="PRIMAIVORA" class="logo-img">
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">Smart Solutions for a Sustainable Future</div>
+                <h1 class="hero-title">
+                    Transforming Businesses Through
+                    <span class="gradient-text">Innovation & Sustainability</span>
+                </h1>
+                <p class="hero-description">
+                    Leading provider of IT services, AI solutions, and renewable energy systems across UAE and Jordan. 
+                    We empower organizations with cutting-edge technology and sustainable practices.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Explore Services</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">7+</div>
+                        <div class="stat-label">Core Services</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Regional Markets</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Client Focused</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What We Offer</span>
+                <h2 class="section-title">Comprehensive <span class="gradient-text">Solutions</span></h2>
+                <p class="section-description">
+                    From digital transformation to renewable energy, we deliver integrated solutions 
+                    that drive growth and sustainability.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-service="1">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">IT Services & Digital Transformation</h3>
+                    <p class="service-description">
+                        Advanced IT services, digital infrastructure, cloud solutions, cyber security, 
+                        and enterprise software that improve operational efficiency, scalability, and business resilience.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">Cloud Solutions</span>
+                        <span class="feature-tag">Cyber Security</span>
+                        <span class="feature-tag">Enterprise Software</span>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card" data-service="2">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Artificial Intelligence & Automation</h3>
+                    <p class="service-description">
+                        AI-powered platforms, data analytics, intelligent automation, and machine learning solutions 
+                        that enhance decision-making, productivity, and innovation across multiple industries.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">Machine Learning</span>
+                        <span class="feature-tag">Data Analytics</span>
+                        <span class="feature-tag">Process Automation</span>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card" data-service="3">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"/>
+                            <line x1="12" y1="1" x2="12" y2="3"/>
+                            <line x1="12" y1="21" x2="12" y2="23"/>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                            <line x1="1" y1="12" x2="3" y2="12"/>
+                            <line x1="21" y1="12" x2="23" y2="12"/>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Renewable Energy & Solar Solutions</h3>
+                    <p class="service-description">
+                        Comprehensive solar energy services including system design, consultancy, power solutions 
+                        for commercial and industrial clients, and smart energy management systems.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">Solar Design</span>
+                        <span class="feature-tag">Energy Optimization</span>
+                        <span class="feature-tag">Smart Monitoring</span>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card" data-service="4">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3v18h18"/>
+                            <path d="M18 17V9"/>
+                            <path d="M13 17V5"/>
+                            <path d="M8 17v-3"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Sustainability & Environmental Solutions</h3>
+                    <p class="service-description">
+                        Technology-enabled environmental solutions, carbon reduction strategies, ESG support systems, 
+                        and sustainable operations management aligned with global standards.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">ESG Support</span>
+                        <span class="feature-tag">Carbon Reduction</span>
+                        <span class="feature-tag">Green Operations</span>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card" data-service="5">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M2 12h20"/>
+                            <path d="M17 7l-5 5-5-5M7 17l5-5 5 5"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Productivity & Innovation Software</h3>
+                    <p class="service-description">
+                        Custom software platforms that streamline workflows, optimize resources, 
+                        enhance collaboration, and support innovation within organizations.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">Workflow Tools</span>
+                        <span class="feature-tag">Collaboration</span>
+                        <span class="feature-tag">Resource Management</span>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card" data-service="6">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Consulting & Advisory Services</h3>
+                    <p class="service-description">
+                        Strategic consulting in IT transformation, AI adoption, renewable energy integration, 
+                        and sustainability initiatives aligned with international standards and regional regulations.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">IT Strategy</span>
+                        <span class="feature-tag">AI Adoption</span>
+                        <span class="feature-tag">Energy Feasibility</span>
+                    </div>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="service-card" data-service="7">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Regional & Global Impact</h3>
+                    <p class="service-description">
+                        Contributing to sustainable economic development in the UAE and international markets 
+                        through digital innovation, clean energy adoption, and responsible technology use.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">UAE Market</span>
+                        <span class="feature-tag">Jordan Operations</span>
+                        <span class="feature-tag">Global Standards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-badge">Who We Are</span>
+                    <h2 class="section-title">Powering the Future with <span class="gradient-text">Smart Solutions</span></h2>
+                    <p class="about-description">
+                        PRIMAIVORA Smart Solutions is at the forefront of technological innovation and sustainable development. 
+                        We bridge the gap between cutting-edge digital transformation and environmental responsibility, 
+                        delivering solutions that drive both business success and positive global impact.
+                    </p>
+                    <p class="about-description">
+                        With a strong presence in the United Arab Emirates and Jordan, we serve clients across 
+                        commercial, industrial, and institutional sectors. Our multidisciplinary approach combines 
+                        expertise in information technology, artificial intelligence, renewable energy, and sustainability 
+                        consulting to create comprehensive solutions tailored to modern business challenges.
+                    </p>
+                    <div class="about-locations">
+                        <div class="location-item">
+                            <div class="location-icon">🇦🇪</div>
+                            <div class="location-details">
+                                <div class="location-country">United Arab Emirates</div>
+                                <div class="location-desc">Regional Hub</div>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">🇯🇴</div>
+                            <div class="location-details">
+                                <div class="location-country">Jordan</div>
+                                <div class="location-desc">Operations Center</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-card card-1">
+                        <div class="card-icon">💡</div>
+                        <div class="card-text">Innovation</div>
+                    </div>
+                    <div class="visual-card card-2">
+                        <div class="card-icon">🌱</div>
+                        <div class="card-text">Sustainability</div>
+                    </div>
+                    <div class="visual-card card-3">
+                        <div class="card-icon">🚀</div>
+                        <div class="card-text">Growth</div>
+                    </div>
+                    <div class="visual-card card-4">
+                        <div class="card-icon">🎯</div>
+                        <div class="card-text">Excellence</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-badge">Get in Touch</span>
+                    <h2 class="section-title">Let's Build Something <span class="gradient-text">Amazing Together</span></h2>
+                    <p class="contact-description">
+                        Ready to transform your business with innovative technology and sustainable solutions? 
+                        Our team is here to help you navigate your digital transformation journey.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div class="method-details">
+                                <div class="method-label">Email</div>
+                                <a href="mailto:Sales@primaivora.com" class="method-value">Sales@primaivora.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="method-details">
+                                <div class="method-label">Phone</div>
+                                <a href="tel:+962790983333" class="method-value">+962 79 098 3333</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="method-details">
+                                <div class="method-label">Locations</div>
+                                <div class="method-value">UAE • Jordan</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-cta">
+                        <p class="cta-text">Interested in our services?</p>
+                        <a href="mailto:Sales@primaivora.com" class="btn btn-primary">Send us a Message</a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interest</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="it">IT Services & Digital Transformation</option>
+                                <option value="ai">Artificial Intelligence & Automation</option>
+                                <option value="solar">Renewable Energy & Solar Solutions</option>
+                                <option value="sustainability">Sustainability Solutions</option>
+                                <option value="software">Productivity Software</option>
+                                <option value="consulting">Consulting & Advisory</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="PRIMAIVORA" class="footer-logo">
+                    <p class="footer-tagline">Smart Solutions for a Sustainable Future</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">IT Services</a></li>
+                            <li><a href="#services">AI & Automation</a></li>
+                            <li><a href="#services">Solar Solutions</a></li>
+                            <li><a href="#services">Sustainability</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Locations</h4>
+                        <ul>
+                            <li>United Arab Emirates</li>
+                            <li>Jordan</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PRIMAIVORA Smart Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
